@@ -11,6 +11,7 @@ Dockerのinstall
 [windows](https://qiita.com/Ogaaaan/items/99fe54f052ca450889f7)
 ※windows10はpro以上にアップグレード要
 
+```
 # 初回のみ
 $> docker pull 616413288045.dkr.ecr.ap-northeast-1.amazonaws.com/ggm_domain
 $> docker run --name ggm_domain -v /{実行環境のフルパス}/:/workdir/ -it 616413288045.dkr.ecr.ap-northeast-1.amazonaws.com/ggm_domain bin/bash
