@@ -14,7 +14,7 @@ Dockerのinstall
 初回: dockerコンテナの作成
 ```
 $> docker build -t ggm/ggm_domain .
-$> docker run --name ggm_domain -v /{実行環境のフルパス}/:/workdir/ -it ggm/ggm_domain bin/bash
+$> docker run --name ggm_domain -v /{実行環境のフルパス}/:/workdir/ -it 616413288045.dkr.ecr.ap-northeast-1.amazonaws.com/ggm_domain bin/bash
 [root@xxxxxxx /]# cd /workdir
 [root@xxxxxxx /]# bundle install
 [root@xxxxxxx /]# bundle exec rspec
