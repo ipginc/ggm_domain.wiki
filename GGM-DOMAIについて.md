@@ -4,14 +4,17 @@ GGM WEBサービス共通のドメイン情報を定義します。
 # 環境構築
 プロジェクト内のDockerfileで実行環境を構築できます。
 
-Dockerのinstall
+## Dockerのinstall
 
 [mac](https://qiita.com/kurkuru/items/127fa99ef5b2f0288b81)
 
 [windows](https://qiita.com/Ogaaaan/items/99fe54f052ca450889f7)
 ※windows10はpro以上にアップグレード要
 
-下記のコマンドで開発環境imageをpullしコンテナを作成します。
+## ECRへのログイン
+[ECRへのログイン処理を実行後、下記のコマンドを参考にしてコンテナを作成して下さい。](https://github.com/ipginc/DockerFiles/wiki)
+
+## コンテナ作成
 
 ```
 # 初回のみ
