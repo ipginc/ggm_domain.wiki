@@ -11,8 +11,7 @@ Dockerのinstall
 [windows](https://qiita.com/Ogaaaan/items/99fe54f052ca450889f7)
 ※windows10はpro以上にアップグレード要
 
-## 例
-ggm_domainの開発環境を構築
+下記のコマンドで開発環境imageをpullしコンテナを作成します。
 
 ```
 # 初回のみ
